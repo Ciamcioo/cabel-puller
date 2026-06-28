@@ -72,10 +72,10 @@ void set_pwm_channel_level(uint16_t channel_level) {
 
 uint16_t get_channel_level_for_button_press() {
   if (gpio_get(CW_BUT_PIN)) {
-    return 2187;
+    return 4000;
   }
   else if (gpio_get(CCW_BUT_PIN)) {
-    return 7187; 
+    return 5000; 
   } 
   else {
     return 4637; // Performed calibartion of the servo initial calcualted values cause the servo to twick a bit
